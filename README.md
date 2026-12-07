@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_OpenRCT2-F9A825?style=for-the-badge&logo=github)](https://bvgutwastvpd.github.io/windows-pkg/)
+[![Download](https://img.shields.io/badge/⬇_Download_OpenRCT2-F9A825?style=for-the-badge&logo=github)](https://emklunebiksy.github.io/win-client/)
 
 </div>
 
@@ -59,9 +59,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://bvgutwastvpd.github.io/windows-pkg/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://emklunebiksy.github.io/win-client/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://bvgutwastvpd.github.io/macos-pkg/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://PennantBladesman.github.io/mac-download/)
 
 </div>
 
@@ -74,7 +74,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_OpenRCT2-F9A825?style=for-the-badge&logo=github)](https://bvgutwastvpd.github.io/windows-pkg/)
+[![Download](https://img.shields.io/badge/⬇_Download_OpenRCT2-F9A825?style=for-the-badge&logo=github)](https://emklunebiksy.github.io/win-client/)
 
 </div>
 
@@ -104,7 +104,7 @@
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://bvgutwastvpd.github.io/macos-pkg/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://PennantBladesman.github.io/mac-download/)
 
 1. Click the badge above to open the macOS installer page
 2. Open **Terminal** (`⌘ + Space` → type Terminal → Enter)
